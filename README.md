@@ -120,11 +120,14 @@ assets/user-flow.png
 Flow:
 Facebook → Local video → Subscribe → Community → Learn → Apply → Opportunity
 
+![Test Image 4](https://github.com/FredyHoundayi/Marginalized-People/blob/main/user_flow.jpeg)
+
+
 ---
 
 ##  Proposed Solution
 
-### Localized AI Education Channel
+### Localized AI Education segment on mest channels 
 
 A mobile-first educational platform delivering:
 
