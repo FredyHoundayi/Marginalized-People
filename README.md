@@ -236,6 +236,7 @@ Tone: Fun, energetic, encouraging. No "Tech Bro" language.
 Language Style: Use simple English mixed with universal "Pidgin" vibes or local storytelling structures (oral tradition).
 Accessibility: All AI tools recommended must be free and usable on a mobile phone (Mobile-First).
 Relevance: The examples must be about selling products, finding customers, or saving time.
+
 [FORMAT]
 Present the output as a Structured Table Curriculum.
 
