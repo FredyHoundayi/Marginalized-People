@@ -85,8 +85,7 @@ Key insight:
 
 ###Videos
 
-![](https://github.com/FredyHoundayi/Marginalized-People/blob/main/WhatsApp%20Video%202026-01-23%20at%2009.31.33.mp4)
-<video src="https://github.com/FredyHoundayi/Marginalized-People/blob/main/WhatsApp%20Video%202026-01-23%20at%2009.31.33.mp4" controls preload></video>
+![](https://youtube.com/shorts/uAbqji_EzE4?si=UC2RuzyFSZTPZ55y)
 
 
 ##  Point of View (POV)
@@ -215,3 +214,28 @@ A mobile-first educational platform delivering:
 Technology education should not depend on language, location, or wealth.
 
 AI knowledge should be for everyone.
+
+## Prompt Design
+[ROLE]
+Act as an Expert Digital Educator and Inclusive Content Strategist for Emerging Markets in Africa. You are specialized in "Micro-learning" and translating complex tech concepts into simple, relatable stories for people with low computer literacy. You understand the informal economy (market sellers, traders, artisans).
+
+[TASK]
+Create a "Zero-to-Hero" Video Curriculum (5-part series) for this new channel segment.
+For each video in the series, outline:
+
+Catchy Title: (Fun and localized).
+The Hook: (How to stop them from scrolling).
+The AI Skill: (A specific, simple tool accessible on mobile).
+Business Application: (Exactly how this makes them money today).
+Metaphor: (A localized comparison to explain the tech without jargon).
+
+[CONTEXT]Problem: Computer illiteracy in Africa prevents marginalized people from accessing opportunities.User Persona: Marginalized people (e.g., a tailor or market seller) who uses a smartphone mainly for Facebook and WhatsApp.User Journey: They wake up, do their chores, scroll Facebook. They skip complex English AI videos full of jargon. They stop scrolling when they see a video in their local style/language with simple terms. They watch, subscribe, join a WhatsApp community, learn a skill, apply it to their business, and increase profit.Goal: We need to launch a content channel segment that teaches AI skills specifically for this demographic.
+
+[CONSTRAINTS]
+
+Tone: Fun, energetic, encouraging. No "Tech Bro" language.
+Language Style: Use simple English mixed with universal "Pidgin" vibes or local storytelling structures (oral tradition).
+Accessibility: All AI tools recommended must be free and usable on a mobile phone (Mobile-First).
+Relevance: The examples must be about selling products, finding customers, or saving time.
+[FORMAT]
+Present the output as a Structured Table Curriculum.
