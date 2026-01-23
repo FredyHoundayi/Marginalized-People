@@ -81,6 +81,10 @@ Key insight:
 
 ---
 
+![Test Image 4](https://github.com/FredyHoundayi/Marginalized-People/blob/main/customer_journey_map.jpeg)
+
+
+
 ##  Point of View (POV)
 
 Marginalized people need accessible knowledge and practical digital skills in their local language so they can discover opportunities, access funding, and feel included in the modern tech economy.
