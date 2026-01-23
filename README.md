@@ -83,9 +83,8 @@ Key insight:
 
 ![Test Image 4](https://github.com/FredyHoundayi/Marginalized-People/blob/main/customer_journey_map.jpeg)
 
-###Videos
 
-![](https://youtube.com/shorts/uAbqji_EzE4?si=UC2RuzyFSZTPZ55y)
+
 
 
 ##  Point of View (POV)
@@ -239,3 +238,9 @@ Accessibility: All AI tools recommended must be free and usable on a mobile phon
 Relevance: The examples must be about selling products, finding customers, or saving time.
 [FORMAT]
 Present the output as a Structured Table Curriculum.
+
+
+##  Videos
+
+[![Watch the video](https://img.youtube.com/vi/uAbqji_EzE4/maxresdefault.jpg)](https://youtube.com/shorts/uAbqji_EzE4?si=UC2RuzyFSZTPZ55y)
+
