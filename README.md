@@ -83,6 +83,10 @@ Key insight:
 
 ![Test Image 4](https://github.com/FredyHoundayi/Marginalized-People/blob/main/customer_journey_map.jpeg)
 
+###Videos
+
+![](https://github.com/FredyHoundayi/Marginalized-People/blob/main/WhatsApp%20Video%202026-01-23%20at%2009.31.33.mp4)
+<video src="https://github.com/FredyHoundayi/Marginalized-People/blob/main/WhatsApp%20Video%202026-01-23%20at%2009.31.33.mp4" controls preload></video>
 
 
 ##  Point of View (POV)
